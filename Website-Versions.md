@@ -1,4 +1,4 @@
-### Website Version's History
+# Website Version's History
 
 ## 0.01
 
@@ -15,7 +15,7 @@ It was the version that was actually supposed to be the 0.02 release so i named 
 ## 0.03
 
 The current development version. Nothing to say about it.
-### Keywords
+# Keywords
 
 B - Beta
 
