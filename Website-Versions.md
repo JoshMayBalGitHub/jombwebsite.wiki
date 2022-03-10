@@ -17,14 +17,12 @@ It was the version that was actually supposed to be the 0.02 release so i named 
 The current development version. Nothing to say about it.
 # Keywords
 
-B - Beta
+### B - Beta
 
 Example: 
-
 0.02B
 
-F - Finished
+### F - Finished
 
 Example:
-
 0.02F
