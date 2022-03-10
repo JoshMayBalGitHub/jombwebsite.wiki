@@ -19,4 +19,12 @@ The current development version. Nothing to say about it.
 
 B - Beta
 
+Example: 
+
+0.02B
+
 F - Finished
+
+Example:
+
+0.02F
