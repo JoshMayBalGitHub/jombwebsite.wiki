@@ -14,7 +14,7 @@ It was the version that was actually supposed to be the 0.02 release so i named 
 
 ## 0.02.1F
 
-It is the version before i scrapped the old index and made it only accesible in the github through the releases and the main source code itself. I kept it because i wasnt really gonna do anything about it and hey maybe i will use it soon. 
+It is the version before i scrapped the old index and made it only accessible in the Github through the releases and the main source code itself. I kept it because i wasn't really gonna do anything about it and hey maybe i will use it soon. Also you might have noticed the new experiment.html, it is the gallery.html and i renamed it for simplicity sake and it wasn't really a gallery.
 
 ## 0.03
 
