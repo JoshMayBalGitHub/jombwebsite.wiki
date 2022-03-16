@@ -1,7 +1,7 @@
 
 # About Me!
 
-Note: This has been ported from website.
+_**Note: This has been ported from website.**_
 
 ## **_So, what is this supposed to be?_**
 
