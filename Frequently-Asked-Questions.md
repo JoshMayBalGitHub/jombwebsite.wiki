@@ -18,5 +18,6 @@ Well, school and I am kinda lazy.
 ## _**What are your links so we can follow you in your development?**_
 
 (Github link here:)
+(Now Gitlab but lol)
 
 _**There.**_
