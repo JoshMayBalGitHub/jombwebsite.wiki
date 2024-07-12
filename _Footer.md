@@ -1,2 +1,2 @@
 ![Jomb Image](https://i.vgy.me/rGAPNn.png)
-### https://joshmaybaljomb.ml/
+### https://joshmaybaljomb.netlify.app/
